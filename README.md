@@ -5,3 +5,5 @@ A browser-based Markdown editor with a side-by-side Markdown and visual view, hi
 
 **Your privacy**: documents stay in your browser. Nothing you write is uploaded; the page only downloads its code libraries and fonts.
 
+**Git page access:**
+https://khaledmahmudkm.github.io/draftline/
