@@ -8,7 +8,7 @@ Version 0.7 (December 2026)
 
 No sign-up and nothing to install. It runs entirely in your browser.
 
-![Draftline with the Markdown source on the left, the visual view on the right, and the annotations panel open](docs/screenshot.png)
+![Draftline with the Markdown source on the left, the visual view on the right, and the annotations panel open](assets/screenshot.png)
 
 ---
 
